@@ -39,6 +39,18 @@ uv run python -c "import agent_framework; print('Agent Framework is ready')"
 Use `uv add <package>` to add dependencies and `deactivate` to leave an activated
 environment.
 
+## Durable Task Scheduler
+
+The `durabletask-azuremanaged` dependency provides the Azure-managed Durable Task
+Scheduler worker and installs the base `durabletask` SDK automatically:
+
+```python
+from durabletask.azuremanaged.worker import DurableTaskSchedulerWorker
+```
+
+Connecting a worker also requires a scheduler endpoint and Azure credentials;
+these are not configured by installing the package.
+
 ## Model configuration
 
 No model provider or credentials are configured yet. Those will be selected when
