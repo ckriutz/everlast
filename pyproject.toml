@@ -6,7 +6,10 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "agent-framework>=1.26.0",
+    "azure-storage-blob>=12.28.0",
     "durabletask-azuremanaged>=1.13.0",
+    "fastapi[standard]>=0.162.4",
+    "python-dotenv>=1.2.4",
 ]
 
 [tool.uv]
